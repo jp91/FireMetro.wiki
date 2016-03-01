@@ -1,4 +1,4 @@
-# Technologies utilisées
+## Langages utilisées
 
 | Langage       | Utilisation           |
 | ------------- |:-------------:|
