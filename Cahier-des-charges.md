@@ -1,12 +1,12 @@
 # **Cahier des charges**
 
-Objectifs
+## Objectifs
 
 Le but de ce projet est de réaliser une application Firefox OS permettant de sélectionner un itinéraire et de le suivre en temps réel avec recalcul si nécessaire. Toute l'application et les données qu'elle utilise doivent être libres ; l'application sera placée sous license CC-BY-NC-SA.
 
 Cette application est susceptible d'être publiée sur le Market Place de Firefox OS
 
-Contraintes
+## Contraintes
 
 Les contraintes sont les suivantes:
 
@@ -15,7 +15,7 @@ Ces cartes doivent pouvoir être utilisées en ligne ou hors ligne Si le smartph
 Bien sur l'application doit être responsive puisquelle doit s'afficher sur smartphone
 Du fait des contraintes technologiques imposées par Firefox OS ( Javascript est le seul langage de programmation possible ), il faut trouver les librairies Javascript permettant l'affichage des cartes, le calcul de l'itinéraire, le géocodage et la récupération du signal GPS.
 
-Environnements
+## Environnements
 
 Le choix s'est porté sur l'environnement Leaflet qui fournit ces quatre fonctionnalités:
 
