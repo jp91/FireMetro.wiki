@@ -17,13 +17,12 @@ Les données de transport doivent être à jour à chaque visite de l'utilisateu
 
 Couvrir le réseau de l'île de France.
 
+
 ## Difficulté rencontrés
 
--Prise en main du SDK de FireFox OS.
--Prise en main des API.
--
--
--
+Prise en main du SDK de FireFox OS.
+Prise en main des API.
+Récupérer les Open Datas de transports publiques à travers la France puis le monde entier.
 
 ## Environnements
 
