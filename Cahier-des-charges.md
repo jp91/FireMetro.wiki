@@ -15,12 +15,12 @@ Les données de transport doivent être à jour à chaque visite de l'utilisateu
 
 ## Contraintes
 
-Couvrir le réseau de l'île de France.
-Avoir des données en temps réelles.
+* Couvrir le réseau de l'île de France.
+* Avoir des données en temps réelles.
 
 
 ## Difficulté rencontrés
 
-Prise en main du SDK de FireFox OS.
-Prise en main des API.
-Récupérer les Open Datas de transports publiques à travers la France puis le monde entier.
+* Prise en main du SDK de FireFox OS.
+* Prise en main des API.
+* Récupérer les Open Datas de transports publiques à travers la France puis le monde entier.
