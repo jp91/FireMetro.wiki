@@ -1,1 +1,3 @@
-Welcome to the FireMetro wiki!
+Firemetro est une application développé par des étudiants de l'université d'Évry dans le but de fournir aux utilisateurs de FireFox OS un service d'informations sur les données de transports publiques du monde entier.
+
+Cette application va donc permettre aux utilisateurs de voyager à travers le monde tout en bénéficiant des plans, itinéraires et horaires des différents lignes de métro et bus de chaque régions du globe.
