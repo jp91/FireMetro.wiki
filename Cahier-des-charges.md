@@ -11,7 +11,7 @@ Les utilisateurs de FireFox OS ont exprimés leurs besoin d'avoir une applicatio
 
 Il doit être possible de visualiser le plan, les horaires, les itinéraires et la gare la plus proche.
 
-Les données de transport doivent à jour à chaque visite de l'utilisateur sur l'application.
+Les données de transport doivent être à jour à chaque visite de l'utilisateur sur l'application.
 
 ## Contraintes
 
