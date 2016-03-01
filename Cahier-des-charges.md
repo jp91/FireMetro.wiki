@@ -24,12 +24,3 @@ Avoir des données en temps réelles.
 Prise en main du SDK de FireFox OS.
 Prise en main des API.
 Récupérer les Open Datas de transports publiques à travers la France puis le monde entier.
-
-## Environnements
-
-Le choix s'est porté sur l'environnement Leaflet qui fournit ces quatre fonctionnalités:
-
-Affichage des cartes Open Streetmap : Leaflet
-Calcul des itinéraires : Leaflet Routing Machine
-Géocodage : Leaflet Control Geocoder
-Récupération du signal GPS : Leaflet GPS
