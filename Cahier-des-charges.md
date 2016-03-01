@@ -7,7 +7,7 @@ C'est pourquoi, il a été demandé à deux étudiants de développer une nouvel
 
 ## Objectifs
 
-Les besoins exprimés par la formation MIAGE d'Evry
+Les utilisateurs de FireFox OS ont exprimés leurs besoin d'avoir une application permettant d'obtenir les services d'information sur le métro dans un premier temps partout en France puis dans une second temps partout à l'étranger.
 
 ## Contraintes
 
