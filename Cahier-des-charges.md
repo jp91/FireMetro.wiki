@@ -1,10 +1,13 @@
 # **Cahier des charges**
 
+## Contexte
+
+L'université d'Evry propose à ses étudiants de développer des applications libres pour le système d'exploitation FireFox OS. Un projet de développement d'une application métro existait déjà mais cette dernière a été abandonnée car non fonctionnelle et obsolète.
+C'est pourquoi, il a été demandé à deux étudiants de développer une nouvelle application qu'on nommera FireMetro.
+
 ## Objectifs
 
-Le but de ce projet est de réaliser une application Firefox OS permettant de sélectionner un itinéraire et de le suivre en temps réel avec recalcul si nécessaire. Toute l'application et les données qu'elle utilise doivent être libres ; l'application sera placée sous license CC-BY-NC-SA.
-
-Cette application est susceptible d'être publiée sur le Market Place de Firefox OS
+Les besoins exprimés par la formation MIAGE d'Evry
 
 ## Contraintes
 
