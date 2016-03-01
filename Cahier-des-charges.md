@@ -5,9 +5,13 @@
 L'université d'Evry propose à ses étudiants de développer des applications libres pour le système d'exploitation FireFox OS. Un projet de développement d'une application métro existait déjà mais cette dernière a été abandonnée car non fonctionnelle et obsolète.
 C'est pourquoi, il a été demandé à deux étudiants de développer une nouvelle application qu'on nommera FireMetro.
 
-## Objectifs
+## Besoins
 
-Les utilisateurs de FireFox OS ont exprimés leurs besoin d'avoir une application permettant d'obtenir les services d'information sur le métro dans un premier temps partout en France puis dans une second temps partout à l'étranger.
+Les utilisateurs de FireFox OS ont exprimés leurs besoin d'avoir une application permettant d'obtenir des informations sur les métros dans un premier temps partout en France puis dans une second temps partout à l'étranger.
+
+Il doit être possible de visualiser le plan, les horaires, les itinéraires et la gare la plus proche.
+
+Les données de transport doivent à jour à chaque visite de l'utilisateur sur l'application.
 
 ## Contraintes
 
