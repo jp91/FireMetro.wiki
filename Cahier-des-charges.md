@@ -16,6 +16,7 @@ Les données de transport doivent être à jour à chaque visite de l'utilisateu
 ## Contraintes
 
 Couvrir le réseau de l'île de France.
+Avoir des données en temps réelles.
 
 
 ## Difficulté rencontrés
